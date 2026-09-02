@@ -66,8 +66,8 @@
     <!--<DiginsightDiagnosticsVersion>2.0.0.23</DiginsightDiagnosticsVersion>
     <DiginsightCoreVersion>3.4.*</DiginsightCoreVersion>
     <DiginsightSmartCacheVersion>3.3.*</DiginsightSmartCacheVersion>-->
-    <DiginsightCoreVersion>3.7.*</DiginsightCoreVersion>
-    <DiginsightSmartcacheVersion>3.7.*</DiginsightSmartcacheVersion>
+    <DiginsightCoreVersion>3.8.*</DiginsightCoreVersion>
+    <DiginsightSmartcacheVersion>3.8.*</DiginsightSmartcacheVersion>
     <DiginsightComponentsVersion>1.*</DiginsightComponentsVersion>
     <OpenTelemetryVersion>1.*</OpenTelemetryVersion>
     <OpenTelemetryBetaVersion>1.5.*-*</OpenTelemetryBetaVersion>
