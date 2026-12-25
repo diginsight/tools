@@ -1,3 +1,4 @@
+schema: smartdocs-metadata/v1
 label: feed-monitor
 short: feed-monitor
 order: 1

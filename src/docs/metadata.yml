@@ -1,0 +1,8 @@
+schema: smartdocs-metadata/v1
+space:
+  id: diginsight.tools
+  route-base: /diginsight.tools
+  title: Tools
+  icon: "🛠"
+  description: A .NET tooling workspace with feed monitoring, database utilities, and sample APIs.
+  repository-url: https://github.com/diginsight/tools
