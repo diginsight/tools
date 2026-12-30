@@ -4,5 +4,11 @@ space:
   route-base: /diginsight.tools
   title: Tools
   icon: "🛠"
+  icon-path: images/tools.svg
+  accent-color: "#44b9ec"
+  accent-color-dark: "#2795c5"
+  header-color: "#1f6feb"
+  body-color: "#eef9fd"
+  body-color-dark: "#11232f"
   description: A .NET tooling workspace with feed monitoring, database utilities, and sample APIs.
   repository-url: https://github.com/diginsight/tools
